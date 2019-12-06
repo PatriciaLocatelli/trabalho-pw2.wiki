@@ -1,4 +1,4 @@
-Spring Boot e Vue.js:
+### Spring Boot e Vue.js:
 
 Configurações iniciais : 
 Se for usuário MacOSX:
@@ -14,7 +14,7 @@ Se for usuário Windows:
 choco install npm
 npm install -g @vue/cli
 
-Configurando o Back end:
+## Configurando o Back end:
 Vá em https://start.spring.io/ e inicialize o Spring Boot.
 Adicione ao pom.xml:
 
