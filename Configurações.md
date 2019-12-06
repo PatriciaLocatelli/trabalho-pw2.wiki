@@ -1,16 +1,17 @@
-### Spring Boot e Vue.js:
+# Spring Boot e Vue.js:
 
-Configurações iniciais : 
-Se for usuário MacOSX:
+## Configurações iniciais : 
+
+### Se for usuário MacOSX:
 brew install node
 npm install -g @vue/cli
 
-Se for usuário Linux:
+### Se for usuário Linux:
 sudo apt update
 sudo apt install node
 npm install -g @vue/cli
 
-Se for usuário Windows:
+### Se for usuário Windows:
 choco install npm
 npm install -g @vue/cli
 
@@ -52,5 +53,6 @@ Adicione ao pom.xml:
     `</plugin>`
   `</plugins>`
 `</build>`
-Para o front-end execute o comando:
+
+## Para o front-end execute o comando:
 vue create frontend
