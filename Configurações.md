@@ -1,4 +1,5 @@
 # Spring Boot e Vue.js:
+https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.2.2.RELEASE&packaging=jar&jvmVersion=1.8&groupId=edu.ifrs.poa&artifactId=example&name=example&description=Exemplo%20de%20API&packageName=edu.ifrs.poa.example&dependencies=web,data-jpa,h2
 
 ## Configurações iniciais : 
 
